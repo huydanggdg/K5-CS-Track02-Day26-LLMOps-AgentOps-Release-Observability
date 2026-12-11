@@ -1,0 +1,4 @@
+langfuse
+google-adk>=2
+openinference-instrumentation-google-adk
+openai
